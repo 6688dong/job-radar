@@ -1,9 +1,37 @@
 {
-  "updated_at": "2026-12-01 02:46:31",
-  "latest_date": "2026-12-01",
-  "today_new_count": 5,
+  "updated_at": "2026-12-02 09:44:34",
+  "latest_date": "2026-12-02",
+  "today_new_count": 2,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "运维工程师（高级）",
+      "company": "同创永益",
+      "city": "北京",
+      "salary": "12-18k",
+      "date": "2026-11-25",
+      "url": "https://www.liepin.com/job/1984748647.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "匹配Linux系统管理、Shell/Python脚本及Hadoop/HBase/Spark等大数据生态运维",
+      "gap": "要求5年以上经验，学历大专起步，部分腾讯云TCE专有云及信创组件需入职后熟悉",
+      "added_date": "2026-12-02",
+      "id": "同创永益|运维工程师高级|北京"
+    },
+    {
+      "title": "项目管理实习生/校招（大模型数据集交付）",
+      "company": "北京五十帧网络科技",
+      "city": "北京",
+      "salary": "未知",
+      "date": "5天前",
+      "url": "https://www.zhipin.com/job_detail/9fb91a7c487c50e10nFz2966E1NX.html",
+      "verify_status": "摘要快照·待核实",
+      "track": "AI部署/交付运维",
+      "match": "符合大模型数据集交付相关AI交付方向，企业直招",
+      "gap": "正文受登录墙限制，需点开核对完整JD",
+      "added_date": "2026-12-02",
+      "id": "北京五十帧网络|项目管理实习生/校招大模型数据集交付|北京"
+    },
     {
       "title": "FDE（前线/前沿部署工程师）",
       "company": "大禹节水",
