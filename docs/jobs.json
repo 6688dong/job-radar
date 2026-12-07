@@ -1,9 +1,51 @@
 {
-  "updated_at": "2026-12-06 23:26:04",
-  "latest_date": "2026-12-06",
+  "updated_at": "2026-12-08 02:50:54",
+  "latest_date": "2026-12-08",
   "today_new_count": 3,
   "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "运行交付岗（中间件运维）",
+      "company": "阳光数智科技有限责任公司",
+      "city": "北京",
+      "salary": "11-22k",
+      "date": "2026-11-22",
+      "url": "https://www.liepin.com/job/1974492451.shtml",
+      "verify_status": "原网页已核验",
+      "track": "大数据/系统运维",
+      "match": "属于保险甲方全资子公司直招，熟悉Linux、Shell与Kafka/Redis等中间件运维",
+      "gap": "熟练使用Python/Go，具备自动化运维或智能运维项目经验要求",
+      "added_date": "2026-12-08",
+      "id": "阳光数智|运行交付岗中间件运维|北京"
+    },
+    {
+      "title": "天津FDE 前置交付工程师（AI 智能体方向）",
+      "company": "天津市九鼎云图智能数据技术有限公司",
+      "city": "天津",
+      "salary": "10-15k",
+      "date": "2026-12-03",
+      "url": "https://www.liepin.com/job/1987150939.shtml",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "具备FDE前置交付经验，熟悉大模型应用开发、RAG/知识库与Linux/Docker等工程能力，符合岗位画像。",
+      "gap": "要求5-10年经验，候选人资历可能刚达门槛或略有差距。",
+      "added_date": "2026-12-08",
+      "id": "天津市九鼎云图智能数据技术|天津fde前置交付工程师ai智能体方向|天津"
+    },
+    {
+      "title": "AI安全前线部署工程师【FDE】",
+      "company": "北京神州泰岳软件股份有限公司",
+      "city": "北京",
+      "salary": "35-45k",
+      "date": "2026-12-04",
+      "url": "https://www.liepin.com/job/1987189335.shtml",
+      "verify_status": "原网页已核验",
+      "track": "AI部署/交付运维",
+      "match": "甲方自招/直招性质，契合AI安全与大模型前线交付（FDE）方向，熟悉Dify/Agent及Python脚本。",
+      "gap": "对底层安全运营和合规等专项框架要求较高。",
+      "added_date": "2026-12-08",
+      "id": "北京神州泰岳软件|ai安全前线部署工程师【fde】|北京"
+    },
     {
       "title": "前沿部署工程师（FDE）",
       "company": "深圳市中兴新云服务有限公司",
