@@ -1,9 +1,23 @@
 {
-  "updated_at": "2026-12-11 06:13:03",
-  "latest_date": "2026-12-11",
-  "today_new_count": 0,
-  "model": "gemini-3.5-flash-lite,gemini-3.1-flash-lite-preview,gemini-3.1-flash-lite,gemini-2.5-flash-lite,gemini-2.5-flash,gemini-flash-lite-latest,gemini-flash-latest,gemini-3-flash-preview,gemini-3.5-flash,gemini-omni-flash-preview,gemini-omni-1.1-flash,gemini-omni-1.2-flash,gemini-3.6-flash,gemini-3.7-flash,gemini-3.8-flash,gemma-4-26b-a4b-it,gemma-4-31b-it,gemini-pro-latest,gemini-2.5-pro,gemini-3.1-pro-preview,gemini-3.1-pro-preview-customtools,nano-banana-pro-preview,gemini-nano-banana-2.1,gemini-nano-banana-3,gemini-3.5-transcribe,gemini-4-argon,gemini-4-carbon,gemini-4-hydrogen,gemini-4-neon,lyria-3-clip-preview,lyria-3-pro-preview,lyria-3.5,gemini-robotics-er-2-preview,gemini-2.5-computer-use-preview-10-2025,gemini-transcribe-1,antigravity-preview-05-2026,antigravity-preview-09-2026,antigravity-preview-latest,deep-research-max-preview-04-2026",
+  "updated_at": "2026-12-12 07:04:35",
+  "latest_date": "2026-12-12",
+  "today_new_count": 1,
+  "model": "gemini-3.5-flash-lite",
   "jobs": [
+    {
+      "title": "网络运维工程师-稳定性方向",
+      "company": "字节跳动",
+      "city": "北京",
+      "salary": "未知",
+      "date": "2026-11-26",
+      "url": "https://jobs.bytedance.com/experienced/m/position/detail/7287526605927778616",
+      "verify_status": "摘要快照·待核实",
+      "track": "AI部署/交付运维",
+      "match": "具备大厂稳定性方向运维及服务支持背景，契合Linux与基础设施运维能力。",
+      "gap": "正文受登录墙限制，需点开核对完整JD，网络或集群具体要求待确认。",
+      "added_date": "2026-12-12",
+      "id": "字节跳动|网络运维工程师稳定性方向|北京"
+    },
     {
       "title": "大数据运维工程师",
       "company": "Soul APP",
